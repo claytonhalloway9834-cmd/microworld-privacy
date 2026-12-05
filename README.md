@@ -24,7 +24,7 @@ _生效日期：2026 年 12 月 5 日_
 
 ## 联系我们
 
-如有任何问题，请发邮件到：ember.wtill.warm@gmail.com
+如有任何问题，请发邮件到：ember.still.warm@gmail.com
 
 # Micro World · Privacy Policy
 
@@ -52,4 +52,4 @@ If we ever add a feature that needs to collect information (for example ads), we
 
 ## Contact
 
-If you have any questions, email: ember.wtill.warm@gmail.com
+If you have any questions, email: ember.still.warm@gmail.com
